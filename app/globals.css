@@ -2310,15 +2310,18 @@ svg {
   }
 
   .mochi-hero-art .mochi-art-sales {
-    top: 35%;
+    top: 40%;
+    left: 14%;
   }
 
   .mochi-hero-art .mochi-art-marketing {
-    top: 42%;
+    top: 61%;
+    left: 14%;
   }
 
   .mochi-hero-art .mochi-art-technology {
     top: 50%;
+    left: 14%;
   }
 
   .mochi-hero-art .mochi-art-workforce {
@@ -2371,6 +2374,18 @@ svg {
   .mochi-core-item p {
     display: block;
     font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .mochi-hero-art .mochi-art-label {
+    font-size: 10px;
+  }
+
+  .mochi-hero-art .mochi-art-sales,
+  .mochi-hero-art .mochi-art-marketing,
+  .mochi-hero-art .mochi-art-technology {
+    left: 12.5%;
   }
 }
 
