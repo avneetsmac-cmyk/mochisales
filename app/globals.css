@@ -2111,3 +2111,291 @@ svg {
     display: none;
   }
 }
+
+@media (min-width: 761px) and (max-width: 900px) {
+  .mochi-header {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    min-height: 64px;
+  }
+
+  .mochi-menu-toggle {
+    display: flex;
+    grid-column: 3;
+    grid-row: 1;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    width: 42px;
+    height: 42px;
+    padding: 8px;
+    border: 1px solid #e5eaf3;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+  }
+
+  .mochi-menu-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+    background: #101b3d;
+  }
+
+  .mochi-nav {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 3%;
+    left: 3%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    width: auto;
+    height: auto;
+    padding: 8px 14px;
+    border: 1px solid #edf0f5;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 12px 28px rgba(16, 27, 61, 0.08);
+  }
+
+  .mochi-nav.is-open {
+    display: flex;
+  }
+
+  .mochi-nav a {
+    min-height: 46px;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 14px;
+  }
+
+  .mochi-nav a:last-child {
+    border-bottom: 0;
+  }
+
+  .mochi-nav a.active::after {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .mochi-header {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    height: auto;
+    min-height: 60px;
+    padding: 8px 12px;
+  }
+
+  .mochi-logo {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+  }
+
+  .mochi-menu-toggle {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .mochi-nav {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 12px;
+    left: 12px;
+    width: auto;
+    margin: 0;
+  }
+
+  .mochi-header-cta {
+    position: static;
+    grid-column: 2;
+    grid-row: 1;
+    min-height: 40px;
+    padding: 0 10px;
+    font-size: 11px;
+  }
+
+  .mochi-hero {
+    min-width: 0;
+    padding: 24px 18px;
+  }
+
+  .mochi-hero-copy {
+    left: 0;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .mochi-hero-copy h1 {
+    top: 0;
+    left: 0;
+    width: 100%;
+    font-size: clamp(30px, 8.5vw, 42px);
+    letter-spacing: -1.5px;
+  }
+
+  .mochi-hero-description {
+    top: 0;
+    left: 0;
+    height: auto;
+    margin: 12px 0 20px;
+    font-size: clamp(13px, 3.8vw, 15px);
+    line-height: 1.45;
+  }
+
+  .mochi-hero-buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .mochi-primary-button,
+  .mochi-secondary-button {
+    position: static;
+    flex: 1 1 160px;
+    width: auto;
+    min-height: 44px;
+    height: auto;
+    padding: 8px 12px;
+    font-size: clamp(11px, 3.2vw, 13px);
+    text-align: center;
+    transform: none;
+  }
+
+  .mochi-hero-art,
+  .mochi-hero-art img.mochi-hero-mobile-image {
+    left: 0;
+  }
+
+  .mochi-hero-art {
+    width: calc(100% + 36px);
+    aspect-ratio: 997 / 1104;
+    min-height: 0;
+    margin: 18px -18px 0;
+    overflow: hidden;
+  }
+
+  .mochi-hero-art img.mochi-hero-mobile-image {
+    position: absolute;
+    top: -30%;
+    left: 0;
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+  }
+
+  .mochi-hero-art .mochi-art-sales {
+    top: 35%;
+  }
+
+  .mochi-hero-art .mochi-art-marketing {
+    top: 42%;
+  }
+
+  .mochi-hero-art .mochi-art-technology {
+    top: 50%;
+  }
+
+  .mochi-hero-art .mochi-art-workforce {
+    top: 38%;
+  }
+
+  .mochi-hero-art .mochi-art-training {
+    top: 46%;
+  }
+}
+
+@media (max-width: 390px) {
+  .mochi-header {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    padding-right: 8px;
+    padding-left: 8px;
+  }
+
+  .mochi-header-cta {
+    gap: 5px;
+    min-height: 38px;
+    padding: 0 7px;
+    font-size: 10px;
+  }
+
+  .mochi-core-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mochi-core-item {
+    padding: 14px 8px;
+  }
+
+  .mochi-core-item:nth-child(even) {
+    border-left: 1px solid #e1e6f0;
+  }
+
+  .mochi-core-item:nth-child(odd) {
+    border-left: 0;
+  }
+
+  .mochi-core-item:nth-child(n + 3) {
+    border-top: 1px solid #e1e6f0 !important;
+  }
+
+  .mochi-core-item h3 {
+    font-size: 14px;
+  }
+
+  .mochi-core-item p {
+    display: block;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .mochi-services-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mochi-service-image-wrap {
+    height: 190px;
+  }
+
+  .mochi-service-content {
+    min-height: 0;
+    padding: 12px 12px 48px;
+  }
+
+  .mochi-service-title-row h3 {
+    font-size: 15px;
+  }
+
+  .mochi-service-content p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 320px) {
+  .mochi-header-cta {
+    display: none;
+  }
+}
+
+@media (min-width: 761px) {
+  .mochi-art-sales,
+  .mochi-art-marketing,
+  .mochi-art-technology {
+    transform: translateX(5%);
+  }
+
+  .mochi-art-workforce,
+  .mochi-art-training {
+    transform: translateX(10%);
+  }
+}
+
+.mochi-service-content {
+  padding-right: 16px;
+}
+
+.mochi-service-arrow {
+  display: none;
+}
