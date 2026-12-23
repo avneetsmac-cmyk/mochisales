@@ -704,20 +704,44 @@ svg {
 
 .country-flag {
   display: inline-flex;
+  flex: 0 0 auto;
   align-items: center;
   justify-content: center;
-  flex-shrink: 0;
-  font-size: 2em;
+  width: clamp(24px, 2.4vw, 36px);
+  height: clamp(24px, 2.4vw, 36px);
+  border: 1px solid rgba(220, 232, 255, 0.9);
+  border-radius: 50%;
+  background: #fff;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 78% 78%;
+  box-shadow: 0 2px 6px rgba(16, 27, 61, 0.12);
+  font-size: 1.35em;
   line-height: 1;
 }
 
-.country-flag {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  font-size: 1.65em;
-  line-height: 1;
+.country-flag-usa {
+  background-image: url("/flags/usa.svg");
+}
+
+.country-flag-uk {
+  background-image: url("/flags/uk.svg");
+}
+
+.country-flag-india {
+  background-image: url("/flags/india.svg");
+}
+
+.country-flag-europe {
+  background-image: url("/flags/europe.svg");
+}
+
+.country-flag-uae {
+  background-image: url("/flags/uae.svg");
+}
+
+.country-flag-globe {
+  background-image: none;
 }
 
 
@@ -2380,13 +2404,19 @@ svg {
 }
 
 @media (min-width: 761px) {
-  .mochi-art-sales,
+  .mochi-art-sales {
+    transform: translate(5%, -5px);
+  }
+
   .mochi-art-marketing,
   .mochi-art-technology {
     transform: translateX(5%);
   }
 
-  .mochi-art-workforce,
+  .mochi-art-workforce {
+    transform: translate(10%, -5px);
+  }
+
   .mochi-art-training {
     transform: translateX(10%);
   }

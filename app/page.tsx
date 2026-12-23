@@ -155,18 +155,22 @@ function SocialIcon({ type }: { type: string }) {
   );
 }
 
+type CountryFlag = "usa" | "uk" | "india" | "europe" | "uae" | "globe";
+
 function CountryLabel({
   className,
   flag,
   children,
 }: {
   className: string;
-  flag: string;
+  flag: CountryFlag;
   children: ReactNode;
 }) {
   return (
     <div className={`global-country-label ${className}`}>
-      <span className="country-flag">{flag}</span>
+      <span className={`country-flag country-flag-${flag}`} aria-hidden="true">
+        {flag === "globe" ? "🌐" : null}
+      </span>
       <span>{children}</span>
     </div>
   );
@@ -340,12 +344,12 @@ export default function Home() {
             <span>Franchises &amp; Global Markets.</span>
           </h2>
 
-          <CountryLabel className="country-usa" flag="🇺🇸">USA</CountryLabel>
-          <CountryLabel className="country-uk" flag="🇬🇧">UK</CountryLabel>
-          <CountryLabel className="country-india" flag="🇮🇳">India</CountryLabel>
-          <CountryLabel className="country-europe" flag="🇪🇺">Europe</CountryLabel>
-          <CountryLabel className="country-uae" flag="🇦🇪">UAE</CountryLabel>
-          <CountryLabel className="country-more" flag="🌐">& More Markets</CountryLabel>
+          <CountryLabel className="country-usa" flag="usa">USA</CountryLabel>
+          <CountryLabel className="country-uk" flag="uk">UK</CountryLabel>
+          <CountryLabel className="country-india" flag="india">India</CountryLabel>
+          <CountryLabel className="country-europe" flag="europe">Europe</CountryLabel>
+          <CountryLabel className="country-uae" flag="uae">UAE</CountryLabel>
+          <CountryLabel className="country-more" flag="globe">& More Markets</CountryLabel>
 
 
           <div className="global-tile-label tile-location">
@@ -477,7 +481,7 @@ export default function Home() {
 
           <div className="footer-column footer-contact">
             <h3>Contact Us</h3>
-            <a href="tel:+919876543210"><span>♧</span> +91 98765 43210</a>
+            <a href="tel:+919244904637"><span>♧</span> +91 92449 04637</a>
             <a href="mailto:hello@mochisales.com"><span>✉</span> hello@mochisales.com</a>
             <p><span>⌖</span> New Delhi, India</p>
             <a href="https://www.mochisales.com"><span>◎</span> www.mochisales.com</a>
